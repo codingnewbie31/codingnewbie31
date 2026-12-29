@@ -1,7 +1,7 @@
 # Hi, I'm Danyal
 
-I'm a Computer Science graduate and full stack developer in Peshawar, Pakistan.
-I like building software for problems I see around me, and I'm now moving into applied AI.
+I'm a Computer Science graduate and a full stack developer intern at Aptech Media.
+I build web applications with React, Next.js and Node.js, and I'm interested in using AI to solve practical problems for businesses and people.
 
 ## What I'm working on
 
