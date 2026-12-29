@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Danyal
 
-<!--
-**codingnewbie31/codingnewbie31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate and full stack developer in Peshawar, Pakistan.
+I like building software for problems I see around me, and I'm now moving into applied AI.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Haazir](https://github.com/codingnewbie31/Final-Year-Project)**: part-time shift work with the pay shown upfront.
+My final year project, now being rebuilt with PostgreSQL. [See it live](https://final-year-project-m1uy.vercel.app)
+
+**Factory management system**: orders, stock, production and receipts for a family beverage business.
+React, Node.js and PostgreSQL. The code is private for now.
+
+**[Dental clinic website](https://github.com/codingnewbie31/dental-clinic-website)**: the front end, built during my internship.
+Next.js, TypeScript and Tailwind CSS.
+
+## What I use
+
+JavaScript, TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Prisma, Tailwind CSS
+
+## What's next
+
+Adding smarter job matching to Haazir, and testing whether it beats ordinary keyword search.
+I'm learning Python for this.
+
+## Contact
+
+[Email](mailto:danyalfayaz3102@gmail.com) or [LinkedIn](https://www.linkedin.com/in/danyal-fayaz)
